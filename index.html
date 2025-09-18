@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎉 WELCOME EMAIL - YOU'RE NOW A WAFFLEME MEMBER!!! 🧇</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap');
+        
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(45deg, #ff00ff, #00ffff, #ffff00, #ff0000, #00ff00);
+            background-size: 400% 400%;
+            animation: rainbow 2s ease-in-out infinite alternate;
+            font-family: 'Times New Roman', serif;
+            overflow-x: auto;
+        }
+        
+        @keyframes rainbow {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        
+        @keyframes blink {
+            0%, 50% { opacity: 1; }
+            51%, 100% { opacity: 0; }
+        }
+        
+        @keyframes shake {
+            0% { transform: translateX(0); }
+            25% { transform: translateX(-5px) rotate(-1deg); }
+            50% { transform: translateX(5px) rotate(1deg); }
+            75% { transform: translateX(-3px) rotate(-0.5deg); }
+            100% { transform: translateX(0); }
+        }
+        
+        @keyframes spin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border: 10px solid #ff1493;
+            box-shadow: 0 0 50px #ff00ff;
+            position: relative;
+        }
+        
+        .header {
+            background: linear-gradient(90deg, #ff6b35, #f7931e, #ffd23f, #06ffa5, #118ab2, #073b4c);
+            padding: 20px;
+            text-align: center;
+            border-bottom: 5px dashed #ff1493;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .header::before {
+            content: "🧇🧇🧇🧇🧇🧇🧇🧇🧇🧇🧇🧇🧇🧇🧇🧇🧇🧇🧇🧇";
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 200%;
+            animation: scroll 3s linear infinite;
+            font-size: 30px;
+        }
+        
+        @keyframes scroll {
+            0% { left: -100%; }
+            100% { left: 100%; }
+        }
+        
+        .title {
+            font-family: 'Comic Neue', cursive;
+            font-size: 48px;
+            color: #ff0000;
+            text-shadow: 3px 3px 0 #00ff00, 6px 6px 0 #0000ff, 9px 9px 0 #ffff00;
+            animation: shake 0.5s infinite;
+            margin: 20px 0;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+        }
+        
+        .subtitle {
+            font-family: 'Papyrus', fantasy;
+            font-size: 24px;
+            color: #ff69b4;
+            background: #ffff00;
+            padding: 10px;
+            border: 3px dotted #ff0000;
+            animation: blink 1s infinite;
+            margin: 10px 0;
+            transform: rotate(-2deg);
+        }
+        
+        .content {
+            padding: 30px;
+            background: linear-gradient(135deg, #ffeaa7, #fab1a0, #fd79a8, #fdcb6e);
+        }
+        
+        .welcome-text {
+            font-size: 32px;
+            color: #8b00ff;
+            text-align: center;
+            font-family: 'Brush Script MT', cursive;
+            text-decoration: underline overline;
+            margin: 20px 0;
+            background: #00ffff;
+            padding: 15px;
+            border: 5px ridge #ff1493;
+            animation: spin 3s linear infinite;
+        }
+        
+        .features {
+            background: #ff69b4;
+            padding: 20px;
+            margin: 20px 0;
+            border: 8px double #00ff00;
+            transform: skew(-5deg);
+        }
+        
+        .features h2 {
+            font-family: 'Comic Neue', cursive;
+            color: #ffffff;
+            font-size: 28px;
+            text-shadow: 2px 2px 4px #000000;
+            animation: blink 2s infinite;
+        }
+        
+        .feature-list {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .feature-list li {
+            background: linear-gradient(45deg, #ff0000, #00ff00, #0000ff);
+            color: white;
+            padding: 10px;
+            margin: 5px 0;
+            border-radius: 50px;
+            text-align: center;
+            font-weight: bold;
+            font-size: 18px;
+            animation: shake 1s infinite;
+            transform: rotate(1deg);
+        }
+        
+        .feature-list li:nth-child(even) {
+            transform: rotate(-1deg);
+            animation: shake 1.5s infinite reverse;
+        }
+        
+        .cta-section {
+            background: radial-gradient(circle, #ff1493, #00bfff, #32cd32, #ffd700);
+            padding: 30px;
+            text-align: center;
+            margin: 20px 0;
+            border: 10px outset #ff6347;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(45deg, #ff4500, #ff1493, #00ff00, #ff4500);
+            color: white;
+            font-size: 28px;
+            font-family: 'Comic Neue', cursive;
+            padding: 20px 40px;
+            text-decoration: none;
+            border: 5px solid #000000;
+            border-radius: 25px;
+            animation: shake 0.3s infinite, rainbow 1s linear infinite;
+            text-transform: uppercase;
+            font-weight: bold;
+            letter-spacing: 3px;
+            box-shadow: 0 0 30px #ff00ff;
+            margin: 10px;
+        }
+        
+        .cta-button:hover {
+            animation: spin 0.5s linear infinite, blink 0.2s infinite;
+            transform: scale(1.2);
+        }
+        
+        .footer {
+            background: #000000;
+            color: #00ff00;
+            padding: 20px;
+            text-align: center;
+            font-family: 'Courier New', monospace;
+            border-top: 5px wavy #ff0000;
+        }
+        
+        .footer p {
+            margin: 5px 0;
+            animation: blink 3s infinite;
+        }
+        
+        .social-links {
+            margin: 20px 0;
+        }
+        
+        .social-links a {
+            display: inline-block;
+            margin: 0 10px;
+            font-size: 40px;
+            animation: spin 2s linear infinite;
+            text-decoration: none;
+        }
+        
+        .warning {
+            background: #ff0000;
+            color: #ffff00;
+            padding: 15px;
+            margin: 20px 0;
+            border: 3px dashed #ffffff;
+            text-align: center;
+            font-size: 20px;
+            font-weight: bold;
+            animation: blink 0.5s infinite;
+            font-family: 'Comic Neue', cursive;
+        }
+        
+        .marquee {
+            background: #ffff00;
+            color: #ff0000;
+            padding: 10px;
+            white-space: nowrap;
+            overflow: hidden;
+            font-size: 24px;
+            font-weight: bold;
+            border: 3px solid #00ff00;
+        }
+        
+        .marquee span {
+            display: inline-block;
+            padding-left: 100%;
+            animation: marquee 10s linear infinite;
+        }
+        
+        @keyframes marquee {
+            0% { transform: translate3d(100%, 0, 0); }
+            100% { transform: translate3d(-100%, 0, 0); }
+        }
+        
+        .waffle-emoji {
+            font-size: 60px;
+            animation: spin 1s linear infinite;
+            display: inline-block;
+        }
+        
+        .glitch {
+            font-family: 'Comic Neue', cursive;
+            font-size: 36px;
+            color: #ff0000;
+            position: relative;
+            animation: glitch 1s infinite;
+        }
+        
+        @keyframes glitch {
+            0% { transform: translate(0); }
+            20% { transform: translate(-2px, 2px); }
+            40% { transform: translate(-2px, -2px); }
+            60% { transform: translate(2px, 2px); }
+            80% { transform: translate(2px, -2px); }
+            100% { transform: translate(0); }
+        }
+        
+        .copy-button {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: linear-gradient(45deg, #ff4500, #ff1493, #00ff00, #ff4500);
+            color: white;
+            font-size: 16px;
+            font-family: 'Comic Neue', cursive;
+            padding: 15px 25px;
+            border: 3px solid #000000;
+            border-radius: 15px;
+            cursor: pointer;
+            animation: blink 2s infinite;
+            text-transform: uppercase;
+            font-weight: bold;
+            letter-spacing: 2px;
+            box-shadow: 0 0 20px #ff00ff;
+            z-index: 1000;
+        }
+        
+        .copy-button:hover {
+            animation: shake 0.3s infinite, blink 0.5s infinite;
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            <div class="title">
+                <span class="waffle-emoji">🧇</span>
+                WELCOME EMAIL!
+                <span class="waffle-emoji">🧇</span>
+            </div>
+            <div class="subtitle">
+                🎊 OFFICIAL WELCOME TO WAFFLEME! 🎊<br>
+                YOU'RE NOW PART OF THE FAMILY!!!
+            </div>
+        </div>
+        
+        <div class="marquee">
+            <span>🎉 WELCOME! 🎉 YOU'RE NOW A WAFFLEME MEMBER! 🎉 WELCOME BONUS INSIDE! 🎉 WELCOME TO THE WAFFLE FAMILY! 🎉</span>
+        </div>
+        
+        <div class="content">
+            <div class="welcome-text">
+                🎊 OFFICIAL WELCOME EMAIL! 🎊<br>
+                CONGRATULATIONS ON JOINING WAFFLEME!
+            </div>
+            
+            <div class="warning">
+                ⚠️ WARNING: THESE WAFFLES ARE DANGEROUSLY DELICIOUS! ⚠️
+            </div>
+            
+            <div class="glitch">
+                🎉 WELCOME TO WAFFLEME! 🎉<br>
+                This is your OFFICIAL WELCOME EMAIL!<br>
+                Thank you for joining our WAFFLE FAMILY!
+            </div>
+            
+            <div class="features">
+                <h2>🎉 AMAZING FEATURES! 🎉</h2>
+                <ul class="feature-list">
+                    <li>🧇 UNLIMITED WAFFLE VARIETIES!</li>
+                    <li>🍓 FRESH TOPPINGS GALORE!</li>
+                    <li>⚡ LIGHTNING FAST DELIVERY!</li>
+                    <li>💰 UNBEATABLE PRICES!</li>
+                    <li>🎁 FREE SAMPLES EVERY DAY!</li>
+                    <li>🌟 5-STAR CUSTOMER SERVICE!</li>
+                </ul>
+            </div>
+            
+            <div class="cta-section">
+                <h2 style="color: white; font-family: 'Comic Neue', cursive; font-size: 36px; animation: blink 1s infinite;">
+                    🎊 WELCOME MEMBER! 🎊<br>
+                    START YOUR WAFFLE JOURNEY NOW!!!
+                </h2>
+                <a href="#" class="cta-button">ORDER YOUR FIRST WAFFLE!</a>
+                <a href="#" class="cta-button">JOIN VIP CLUB!</a>
+                <a href="#" class="cta-button">GET FREE SAMPLES!</a>
+            </div>
+            
+            <div style="background: #00ffff; padding: 20px; border: 5px groove #ff0000; margin: 20px 0; text-align: center;">
+                <p style="font-family: 'Comic Neue', cursive; font-size: 24px; color: #ff0000; animation: shake 1s infinite;">
+                    🎊 EXCLUSIVE WELCOME MEMBER BONUS! 🎊<br>
+                    👋 WELCOME TO WAFFLEME! 👋
+                </p>
+                <p style="font-size: 20px; color: #0000ff; font-weight: bold;">
+                    Use code: <span style="background: #ffff00; padding: 5px; border: 2px solid #ff0000;">WAFFLE2025</span>
+                </p>
+                <p style="font-size: 18px; color: #008000;">
+                    For 50% OFF your first order!*
+                </p>
+                <p style="font-size: 10px; color: #666;">
+                    *Terms and conditions apply. Offer valid for new customers only. Cannot be combined with other offers.
+                </p>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <div class="social-links">
+                <a href="#" style="color: #1da1f2;">📘</a>
+                <a href="#" style="color: #1da1f2;">🐦</a>
+                <a href="#" style="color: #e1306c;">📷</a>
+                <a href="#" style="color: #ff0000;">📺</a>
+            </div>
+            <p>© 2025 WaffleME - The Ultimate Waffle Experience</p>
+            <p>📧 contact@waffleme.com | 📞 1-800-WAFFLES</p>
+            <p style="font-size: 8px;">
+                🎉 THIS IS YOUR OFFICIAL WELCOME EMAIL! 🎉<br>
+                This email was sent to welcome you to WaffleME because you just signed up! 
+                Welcome to the family! If you want to unsubscribe from these AMAZING welcome emails, too bad! Just kidding, click here to unsubscribe.
+            </p>
+        </div>
+    </div>
+    
+    <button class="copy-button" onclick="copyHTML()">
+        📋 COPY HTML 📋
+    </button>
+    
+    <script>
+        // Copy HTML function
+        function copyHTML() {
+            const htmlContent = document.documentElement.outerHTML;
+            navigator.clipboard.writeText(htmlContent).then(function() {
+                alert('🎉 HTML COPIED TO CLIPBOARD! 🎉\n\nYou can now paste it into your email editor!');
+            }, function(err) {
+                // Fallback for older browsers
+                const textArea = document.createElement('textarea');
+                textArea.value = htmlContent;
+                document.body.appendChild(textArea);
+                textArea.select();
+                document.execCommand('copy');
+                document.body.removeChild(textArea);
+                alert('🎉 HTML COPIED TO CLIPBOARD! 🎉\n\nYou can now paste it into your email editor!');
+            });
+        }
+        
+        // Random color changes
+        setInterval(function() {
+            document.body.style.filter = 'hue-rotate(' + Math.random() * 360 + 'deg)';
+        }, 3000);
+        
+        // Annoying welcome alert
+        setTimeout(function() {
+            alert('🎉 WELCOME TO WAFFLEME! 🎉\n\nThis is your official welcome email!\n\nDon\'t forget to follow us on social media! 🧇');
+        }, 5000);
+    </script>
+</body>
+</html>
